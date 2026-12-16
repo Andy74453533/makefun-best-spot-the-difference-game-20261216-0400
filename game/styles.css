@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #171226; }
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 0;
+  background:
+    radial-gradient(circle at 18% 8%, rgba(255, 183, 106, .28), transparent 34rem),
+    radial-gradient(circle at 86% 92%, rgba(72, 199, 190, .22), transparent 36rem),
+    #171226;
+}
+.stage-wrap { width: min(1280px, 100vw, 160vh); }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22px;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(255, 226, 170, .25);
+  cursor: crosshair;
+  touch-action: manipulation;
+  background: #241a3d;
+}
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap;
+}
+@media (max-width: 700px) { body { padding: 4px; } canvas { border-radius: 10px; } }
